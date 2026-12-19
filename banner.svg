@@ -5,7 +5,7 @@
      role="img"
      aria-labelledby="banner-title banner-description">
   <title id="banner-title">Lucas Anael</title>
-  <desc id="banner-description">Banner com degradê escuro em tons de carvão e marrom, com a logo Lucas Anael em dourado suave.</desc>
+  <desc id="banner-description">Banner com degrad� quase preto e marrom quente, com a logo Lucas Anael em dourado suave.</desc>
 
   <style>
     @keyframes fadeIn {
@@ -20,17 +20,17 @@
 
   <defs>
     <linearGradient id="background-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#111114" />
-      <stop offset="55%" stop-color="#251A17" />
+      <stop offset="0%" stop-color="#0B0809" />
+      <stop offset="55%" stop-color="#1C120F" />
       <stop offset="100%" stop-color="#3B2A21" />
     </linearGradient>
   </defs>
 
   <g id="banner-content">
-    <!-- Degradê escuro inspirado no fundo e na luz quente da foto de perfil. -->
+    <!-- Degrad� escuro inspirado no fundo e na luz quente da foto de perfil. -->
     <rect width="1200" height="180" fill="url(#background-gradient)" />
 
-    <!-- Conteúdo vetorial de logo.svg, incorporado diretamente e escalado para ~160px de largura. -->
+    <!-- Conte�do vetorial de logo.svg, incorporado diretamente e escalado para ~160px de largura. -->
     <g id="banner-logo"
        transform="translate(520 60.7) scale(0.2374)"
        fill="#D9B778">
